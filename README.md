@@ -85,7 +85,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Beatoven Agentic Access](https://apis.io/agentic-access/beatoven/beatoven-agentic-access/)
+- [Beatoven.ai Agentic Access](https://apis.io/agentic-access/beatoven/beatoven-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -110,9 +110,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Beatoven Compose Request Example](https://apis.io/examples/beatoven/beatoven-compose-request-example/)
-- [Beatoven Compose Response Example](https://apis.io/examples/beatoven/beatoven-compose-response-example/)
-- [Beatoven Task Status Response Example](https://apis.io/examples/beatoven/beatoven-task-status-response-example/)
+- [Beatoven.ai Compose Request Example](https://apis.io/examples/beatoven/beatoven-compose-request-example/)
+- [Beatoven.ai Compose Response Example](https://apis.io/examples/beatoven/beatoven-compose-response-example/)
+- [Beatoven.ai Task Status Response Example](https://apis.io/examples/beatoven/beatoven-task-status-response-example/)
 
 #### Collections (3)
 
@@ -122,37 +122,38 @@ Postman and Open Collection request collections.
 - [Beatoven Composition Tasks API](https://apis.io/collections/beatoven/open-beatoven-tasks-api/)
 - [Beatoven Composition Tasks Tracks API](https://apis.io/collections/beatoven/open-beatoven-tracks-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Beatoven.ai — composition rules](https://apis.io/rules/beatoven/beatoven-composition-rules/)
 - [Beatoven.ai — jsonschema rules](https://apis.io/rules/beatoven/beatoven-jsonschema-spectral-rules/)
+- [Beatoven.ai API Rules](https://apis.io/rules/beatoven/beatoven-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Beatoven Authentication](https://apis.io/security/beatoven/beatoven-authentication/)
-- [Beatoven Domain Security](https://apis.io/security/beatoven/beatoven-domain-security/)
+- [Beatoven.ai Authentication](https://apis.io/security/beatoven/beatoven-authentication/)
+- [Beatoven.ai Domain Security](https://apis.io/security/beatoven/beatoven-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Beatoven Plans Pricing](https://apis.io/plans/beatoven/beatoven-plans-pricing/)
+- [Beatoven.ai Plans Pricing](https://apis.io/plans/beatoven/beatoven-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Beatoven Rate Limits](https://apis.io/rate-limits/beatoven/beatoven-rate-limits/)
+- [Beatoven.ai Rate Limits](https://apis.io/rate-limits/beatoven/beatoven-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Beatoven Finops](https://apis.io/finops/beatoven/beatoven-finops/)
+- [Beatoven.ai Finops](https://apis.io/finops/beatoven/beatoven-finops/)
 
 ## Where to find this API
 
@@ -161,8 +162,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.beatoven.ai/)
 - [Documentation](https://www.beatoven.ai/api)
 - [Getting started](https://sync.beatoven.ai/apiDashboard)
-- [Pricing](https://www.beatoven.ai/pricing)
-- [Blog](https://www.beatoven.ai/blog)
 - [Terms of service](https://www.beatoven.ai/tos)
 - [Privacy policy](https://www.beatoven.ai/privacy)
 - [GitHub](https://github.com/Beatoven)
